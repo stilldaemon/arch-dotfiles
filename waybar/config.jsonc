@@ -9,7 +9,20 @@
   "modules-right": ["clock", "cpu", "memory", "pulseaudio", "battery"],
 
   "hyprland/workspaces": {
-    "format": "{id}",
+    "format": "{icon}",
+    "format-icons": {
+      "1": "一",
+      "2": "二",
+      "3": "三",
+      "4": "四",
+      "5": "五",
+      "6": "六",
+      "7": "七",
+      "8": "八",
+      "9": "九",
+      "10": "十",
+      "default": "?"
+    },
     "on-click": "activate",
     "persistent-workspaces": {
       "*": 2
