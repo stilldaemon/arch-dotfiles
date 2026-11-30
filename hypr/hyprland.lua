@@ -271,6 +271,8 @@ hl.bind(secondMod .. " + E", hl.dsp.exec_cmd(fileMan))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(code))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(textEdior))
+hl.bind(secondMod .. " + M",
+  hl.dsp.exec_cmd("kitty --start-as=fullscreen sh -c 'micro \"$HOME/notes/journal/$(date +%F).org\"'"))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(flameshot))
 
 -- rofi menus
