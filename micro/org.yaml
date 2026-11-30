@@ -1,0 +1,8 @@
+filetype: org
+
+detect:
+    filename: "\\.org$"
+
+rules:
+    - special: "^\\*+ .*$"
+    - comment: "^#\\+.*$"
