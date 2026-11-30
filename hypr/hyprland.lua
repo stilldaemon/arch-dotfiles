@@ -57,6 +57,7 @@ local clipboardHistory = "cliphist list | rofi -dmenu | cliphist decode | wl-cop
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function()
+  hl.exec_cmd("syncthing --no-browser")
   hl.exec_cmd("waybar >/dev/null 2>&1")
   hl.exec_cmd("systemctl --user start hyprpolkitagent")
   hl.exec_cmd("hyprctl setcursor Bibata-Modern-Ice 28")
@@ -272,7 +273,7 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(code))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(textEdior))
 hl.bind(secondMod .. " + M",
-  hl.dsp.exec_cmd("kitty --start-as=fullscreen sh -c 'micro \"$HOME/notes/journal/$(date +%F).org\"'"))
+  hl.dsp.exec_cmd("kitty --start-as=fullscreen sh -c 'micro \"$HOME/notes/roam/daily/$(date +%F).org\"'"))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(flameshot))
 
 -- rofi menus
