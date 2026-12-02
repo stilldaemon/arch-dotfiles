@@ -1,7 +1,0 @@
-{
-    "Alt-/": "lua:comment.comment",
-    "Ctrl-Alt-h": "HSplit",
-    "Ctrl-Alt-v": "VSplit",
-    "CtrlUnderscore": "lua:comment.comment",
-    "F5": "lua:wc.wordCount"
-}
