@@ -38,7 +38,7 @@ local fileManager      = "thunar"
 local fileMan          = "kitty yazi"
 local browser          = "firefox"
 local code             = "kitty nvim"
-local textEdior        = "emacs"
+local textEdior        = "emacs ~/notes/roam"
 local flameshot        = "flameshot gui"
 
 -- rofi
