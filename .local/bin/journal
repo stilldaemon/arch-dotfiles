@@ -1,0 +1,2 @@
+#!/bin/sh
+exec kitty --start-as=fullscreen micro "$HOME/notes/roam/daily/$(LC_ALL=C date +%F-%a).org"
