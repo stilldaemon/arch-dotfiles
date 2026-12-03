@@ -40,6 +40,7 @@ local browser          = "firefox"
 local code             = "kitty nvim"
 local textEdior        = "emacs ~/notes/roam"
 local flameshot        = "flameshot gui"
+local journal          = "kitty ~/.local/bin/journal"
 
 -- rofi
 local launcher         = "rofi -show drun -show-icons"
@@ -272,8 +273,7 @@ hl.bind(secondMod .. " + E", hl.dsp.exec_cmd(fileMan))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(code))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(textEdior))
-hl.bind(secondMod .. " + M",
-  hl.dsp.exec_cmd("kitty --start-as=fullscreen sh -c 'micro \"$HOME/notes/roam/daily/$(date +%F).org\"'"))
+hl.bind(secondMod .. " + M", hl.dsp.exec_cmd(journal))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(flameshot))
 
 -- rofi menus
