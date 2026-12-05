@@ -1,2 +1,2 @@
 #!/bin/sh
-exec kitty --start-as=fullscreen micro "$HOME/notes/roam/daily/$(LC_ALL=C date +%F-%a).org"
+exec kitty --override font_size=18 --start-as=fullscreen micro "$HOME/notes/roam/daily/$(LC_ALL=C date +%F-%a).org"
